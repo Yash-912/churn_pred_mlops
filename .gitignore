@@ -20,3 +20,9 @@ terraform.tfvars
 
 .venv/
 .vscode/
+
+# Terraform
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
