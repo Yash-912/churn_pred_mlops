@@ -1,0 +1,15 @@
+# Include base requirements
+-r requirements.txt
+
+# Development Tools
+ipython==8.14.0
+jupyter==1.0.0
+jupyterlab==4.0.5
+notebook==7.0.2
+
+# Code Formatting
+autopep8==2.0.4
+
+# Documentation
+mkdocs==1.5.2
+mkdocs-material==9.2.8

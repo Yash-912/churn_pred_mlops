@@ -1,0 +1,15 @@
+artifact_uri: file:///D:/MlOps/churn-pred/tests/mlruns/531306650617037824/1ac2304188f247908107cfcfe8d0347c/artifacts
+end_time: 1770873633795
+entry_point_name: ''
+experiment_id: '531306650617037824'
+lifecycle_stage: active
+run_id: 1ac2304188f247908107cfcfe8d0347c
+run_name: test-run
+run_uuid: 1ac2304188f247908107cfcfe8d0347c
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1770873633772
+status: 3
+tags: []
+user_id: yashd

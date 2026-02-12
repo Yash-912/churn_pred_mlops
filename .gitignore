@@ -1,1 +1,22 @@
 mlops-admin_accessKeys.csv
+
+# Environment variables
+.env
+.env.local
+
+# Secrets
+secrets/
+*.pem
+*.key
+
+# AWS credentials
+.aws/
+
+# Terraform
+*.tfstate
+*.tfstate.*
+.terraform/
+terraform.tfvars
+
+.venv/
+.vscode/

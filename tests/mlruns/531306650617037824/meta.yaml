@@ -1,0 +1,6 @@
+artifact_location: file:///D:/MlOps/churn-pred/tests/mlruns/531306650617037824
+creation_time: 1770873633608
+experiment_id: '531306650617037824'
+last_update_time: 1770873633608
+lifecycle_stage: active
+name: test-experiment

@@ -1,0 +1,5 @@
+[core]
+    remote = myremote
+['remote "myremote"']
+    url = s3://churn-prediction-raw-data-dev-yash/dvc-cache
+    region = us-east-1

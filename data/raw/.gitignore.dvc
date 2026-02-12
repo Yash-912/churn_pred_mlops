@@ -1,0 +1,5 @@
+outs:
+- md5: 2404128032d947376e5d916acd251a3e
+  size: 18
+  hash: md5
+  path: .gitignore

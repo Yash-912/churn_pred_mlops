@@ -127,7 +127,6 @@ output "private_subnet_ids" {
   description = "IDs of private subnets"
   value       = [aws_subnet.private_1.id, aws_subnet.private_2.id]
 }
-
 output "alb_security_group_id" {
   description = "ID of ALB security group"
   value       = aws_security_group.alb.id
